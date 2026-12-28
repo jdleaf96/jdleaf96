@@ -1,7 +1,3 @@
-## jdleaf
-
-웹·컨테이너 보안을 파고, 필요한 도구는 직접 만듭니다.
-
 📝 [jdleaf.com](https://jdleaf.com)
 
 ### 최근 글
